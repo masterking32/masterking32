@@ -130,6 +130,27 @@ Lua                                              ░░░░░░░░░░�
 
 <!--END_SECTION:waka2-->
 <!--START_SECTION:waka-->
+**I'm a Night 🦉** 
+
+```text
+🌞 Morning                2380 commits        █████░░░░░░░░░░░░░░░░░░░░   18.46 % 
+🌆 Daytime                2992 commits        ██████░░░░░░░░░░░░░░░░░░░   23.21 % 
+🌃 Evening                3384 commits        ███████░░░░░░░░░░░░░░░░░░   26.25 % 
+🌙 Night                  4134 commits        ████████░░░░░░░░░░░░░░░░░   32.07 % 
+```
+📅 **I'm Most Productive on Sunday** 
+
+```text
+Monday                   1922 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.91 % 
+Tuesday                  1937 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.03 % 
+Wednesday                1870 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.51 % 
+Thursday                 1668 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.94 % 
+Friday                   1601 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.42 % 
+Saturday                 1779 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.80 % 
+Sunday                   2113 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.39 % 
+```
+
+
 **I Mostly Code in Python** 
 
 ```text
